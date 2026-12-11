@@ -14,7 +14,7 @@
 }
 
 body {
-    background: #E0F7FA
+    background:  #87CEEB
     color: #333;
 }
 
