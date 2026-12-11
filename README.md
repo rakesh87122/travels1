@@ -238,7 +238,7 @@ footer {
             <button onclick="bookPlace('Jaipur')">Book Now</button>
         </div>
  <div class="card" data-name="Anakapalli">
-            <img src="D:\charan\akp 2.jpg"
+            <img src=
             <h3>Anakapalli</h3>
             <p>Explore forts and royal palaces.</p>
             <p><b>₹9,000 / person</b></p>
