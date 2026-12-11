@@ -210,7 +210,7 @@ footer {
             <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2">
             <h3>Goa</h3>
             <p>Beautiful beaches and sunsets.</p>
-            <p><b>₹5,000 / person</b></p>
+            <p><b>₹5,000/ person</b></p>
             <button onclick="bookPlace('Goa')">Book Now</button>
         </div>
 
@@ -218,7 +218,7 @@ footer {
             <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23">
             <h3>Manali</h3>
             <p>Enjoy mountains and snowfall.</p>
-            <p><b>₹8,000 / person</b></p>
+            <p><b>₹15,000/ person</b></p>
             <button onclick="bookPlace('Manali')">Book Now</button>
         </div>
 
@@ -226,7 +226,7 @@ footer {
             <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944">
             <h3>Kerala</h3>
             <p>Experience nature and backwaters.</p>
-            <p><b>₹7,000 / person</b></p>
+            <p><b>₹8,000 / person</b></p>
             <button onclick="bookPlace('Kerala')">Book Now</button>
         </div>
 
@@ -241,7 +241,7 @@ footer {
             <img src="akp.jpg">
             <h3>Anakapalli</h3>
             <p>Explore forts and royal palaces.</p>
-            <p><b>₹9,000 / person</b></p>
+            <p><b>₹2,000 / person</b></p>
             <button onclick="bookPlace('Anakapalli')">Book Now</button>
         </div>
 
