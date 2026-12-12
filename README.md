@@ -206,12 +206,12 @@ footer {
 
     <div class="places" id="places">
 
-        <div class="card" data-name="Goa">
-            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2">
-            <h3>Goa</h3>
+        <div class="card" data-name="vizag">
+            <img src="">
+            <h3>vizag</h3>
             <p>Beautiful beaches and sunsets.</p>
             <p><b>₹5,000/ person</b></p>
-            <button onclick="bookPlace('Goa')">Book Now</button>
+            <button onclick="bookPlace('vizag')">Book Now</button>
         </div>
 
         <div class="card" data-name="Manali">
@@ -240,7 +240,7 @@ footer {
  <div class="card" data-name="Anakapalli">
             <img src="akp2.jpg.jpeg">
             <h3>Anakapalli</h3>
-            <p>Explore forts and royal palaces.</p>
+            <p>Nookalamma temple </p>
             <p><b>₹2,000 / person</b></p>
             <button onclick="bookPlace('Anakapalli')">Book Now</button>
         </div>
